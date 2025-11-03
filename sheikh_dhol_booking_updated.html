@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شیخ ڈھول بُکنگ - Sheikh Dhol Booking</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+      background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1579033461380-adb47c7ec16d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #f5d27b;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-top: 2rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      background-color: #f5d27b;
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #fff;
+      color: #000;
+    }
+    form {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 500px;
+      color: #f5d27b;
+      text-align: right;
+    }
+    label {
+      display: block;
+      margin: 0.5rem 0 0.2rem;
+      font-size: 1.1rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.6rem;
+      border-radius: 10px;
+      border: none;
+      font-size: 1rem;
+      margin-bottom: 0.8rem;
+    }
+    button {
+      background-color: #f5d27b;
+      color: #000;
+      border: none;
+      border-radius: 50px;
+      padding: 0.8rem 2rem;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #fff;
+      color: #000;
+    }
+    footer {
+      margin: 2rem 0;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <h1>شیخ ڈھول بُکنگ</h1>
+  <h2>Sheikh Dhol Booking - Professional Dhol Service for All Events</h2>
+
+  <div class="buttons">
+    <a href="tel:+923492027561" class="btn">📞 کال کریں</a>
+    <a href="https://wa.me/923492027561" class="btn">💬 واٹس ایپ</a>
+  </div>
+
+  <form id="booking">
+    <h3 style="text-align:center;">بُکنگ فارم</h3>
+    <label>نام:</label>
+    <input type="text" placeholder="اپنا نام درج کریں" required />
+    <label>فون نمبر:</label>
+    <input type="tel" placeholder="اپنا فون نمبر درج کریں" required />
+    <label>ایونٹ کی تاریخ:</label>
+    <input type="date" required />
+    <label>جگہ / ایڈریس:</label>
+    <input type="text" placeholder="ایونٹ کی جگہ درج کریں" required />
+    <label>ایونٹ کی قسم:</label>
+    <select required>
+      <option>بارات</option>
+      <option>مانڈھی</option>
+      <option>پارٹی</option>
+      <option>کارپوریٹ شو</option>
+      <option>دیگر</option>
+    </select>
+    <label>اضافی نوٹ:</label>
+    <textarea rows="3" placeholder="اگر کوئی خاص بات ہو تو یہاں لکھیں..."></textarea>
+    <p style="font-size:0.9rem; color:#ccc;">براہِ کرم بُکنگ کنفرم کرنے سے پہلے تمام تفصیلات چیک کر لیں۔</p>
+    <button type="submit">بُکنگ بھیجیں</button>
+  </form>
+
+  <footer>© 2025 Sheikh Dhol Booking | تمام حقوق محفوظ ہیں</footer>
+</body>
+</html>
